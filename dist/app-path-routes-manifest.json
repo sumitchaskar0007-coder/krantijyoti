@@ -3,5 +3,6 @@
   "/_not-found/page": "/_not-found",
   "/api/join/route": "/api/join",
   "/api/newsletter/route": "/api/newsletter",
+  "/favicon.ico/route": "/favicon.ico",
   "/page": "/"
 }

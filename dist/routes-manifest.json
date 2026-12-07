@@ -52,6 +52,12 @@
       "regex": "^/api/newsletter(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/api/newsletter(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
     }
   ],
   "dataRoutes": [],
