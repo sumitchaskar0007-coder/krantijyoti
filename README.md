@@ -24,4 +24,4 @@ The production build is written to `dist/` and is included in this repository as
 
 VPS service and Nginx configuration are in [`deploy/`](deploy/README.md).
 
-The registration buttons link to the official [Krantijyoti Women’s Run 2027 registration page](https://registrations.indiarunning.com/kranti_jyoti_womens_run_2027_59904).
+The registration buttons link to the [Krantijyoti Women’s Run 2027 registration form](https://docs.google.com/forms/d/e/1FAIpQLSfC-4mRReojFeDysnGwr4QD9_P30bMhLGZgG-ufRhbd0XoECQ/viewform?usp=dialog).

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowLeft, ArrowRight, Backpack, CalendarDays, Check, Clock3, Droplets, Footprints, HeartPulse, MapPin, Medal, Menu, ShieldCheck, Shirt, Sparkles, Trophy, UserRound, X } from "lucide-react";
 
-const registrationUrl = "https://registrations.indiarunning.com/kranti_jyoti_womens_run_2027_59904";
+const registrationUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfC-4mRReojFeDysnGwr4QD9_P30bMhLGZgG-ufRhbd0XoECQ/viewform?usp=dialog";
 const slides = [
   { src: "/images/herosection1.jpeg", alt: "Krantijyoti Women’s Run 2027 event artwork" },
   { src: "/images/herosection2.jpeg", alt: "Krantijyoti Women’s Run 2027 Pune event artwork" },
